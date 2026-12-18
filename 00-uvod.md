@@ -1,5 +1,7 @@
 # Úvod — Komentár k zákonu č. 533/2011 Z. z. o uznávaní a výkone rozhodnutí, ktorými sa ukladá trestná sankcia nespojená s odňatím slobody alebo probačné opatrenie na účely dohľadu v Európskej únii
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 > **Téma:** Zákon umožňuje, aby sa dohľad nad odsúdeným, ktorý zostáva na slobode, vykonával v tom členskom štáte Európskej únie, v ktorom má odsúdený obvyklý pobyt, aj keď o jeho vine a sankcii rozhodol súd iného členského štátu. Upravuje, kedy a ako slovenský súd odovzdá výkon svojho rozhodnutia do zahraničia, za akých podmienok uzná a vykoná cudzie rozhodnutie, ako ho prispôsobí slovenskému právu a kto potom rozhoduje o ďalšom osude sankcie.
 
 ## O tomto komentári
