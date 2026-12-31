@@ -22,6 +22,19 @@ Odsek 1 rozlišuje dva smery postupu. Písmeno a) upravuje „odchádzajúci“ 
 
 Odsek 2 viaže použitie zákona na princíp vzájomnosti v rámci Únie: zákon sa uplatní len voči tomu členskému štátu, ktorý prevzal do svojho právneho poriadku osobitný predpis. Poznámka pod čiarou [1] ho identifikuje ako Rámcové rozhodnutie Rady 2008/947/SVV o uplatňovaní zásady vzájomného uznávania na rozsudky a probačné rozhodnutia na účely dohľadu nad probačnými opatreniami a alternatívnymi sankciami. Ak iný štát rámcové rozhodnutie neprebral, postup podľa tohto zákona nie je možný a spolupráca sa spravuje inými nástrojmi, najmä medzinárodnými zmluvami (porovnaj § 2). V praxi preto musí súd pred začatím postupu overiť, či dotknutý štát transpozíciu vykonal; na to môže využiť súčinnosť ministerstva (§ 21).
 
+
+<a name="jud-sk-eb80a445119db9480982"></a>
+
+**Judikatúra — § 1**
+
+[Okresný súd Poprad · 5Tcud/1/2020 · 2020-10-12 · ECLI:SK:OSPP:2020:8720010673.1](judikatura/09ab1b708187f7b18ef8e2b8.md)
+
+**Relevantné odôvodnenie**
+
+> Rámcové rozhodnutie Rady 2008/947/SVV bolo prevzaté do právneho poriadku Českej republiky zákonom č. 104/2013 Sb. o mezinárodní justiční spolupráci ve věcech trestních, preto je podľa § 1 ods. 2 zákona č. 533/2011 Z. z. možné vo vzťahu k Českej republike postupovať a rozhodovať podľa zákona č. 533/2011 Z. z.
+
+**Význam pre ustanovenie** — Pri posúdení možnosti postupovať podľa zákona vo vzťahu k Českej republike súd zohľadnil prevzatie rámcového rozhodnutia Rady 2008/947/SVV do českého právneho poriadku.
+
 ### § 2 — Vzťah k medzinárodným zmluvám
 
 **Znenie predpisu:**
